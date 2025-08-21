@@ -1,0 +1,45 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:layout="sap.ui.layout" controllerName="exercise1.controller.View1"><Page id="page1" title="{i18n>title}">
+    <content>
+        <sap.ui.layout.form:SimpleForm xmlns:sap.ui.layout.form="sap.ui.layout.form" xmlns:sap.ui.core="sap.ui.core" editable="true" layout="ResponsiveGridLayout" id="form1">
+            <sap.ui.layout.form:content>
+            <Label text="Name" id="label1"/>
+            <Input width="100%" id="input1"/>
+
+            <Label text="Street/No" id="label2"/>
+            <Input width="100%" id="input2"/>
+            <Input width="100%" id="input3" tooltip="layoutData">
+            <layoutData>
+                <layout:GridData id="gridData1" span="XL4 L4 M4 S4"/>
+            </layoutData>
+            </Input>
+
+            <Label text="ZIP Code/City" id="label3"/>
+            <Input width="100%" id="input4" tooltip="layoutData'">
+            <layoutData>
+                <layout:GridData id="gridData2" span="XL4 L4 M4 S4"/>
+            </layoutData>
+            </Input>
+            <Input width="100%" id="input5"/>
+            <Label text="Country" id="label5"/>
+            <ComboBox xmlns="sap.m" id="box1">
+                <items>
+                    <core:Item xmlns:core="sap.ui.core" key="item-1-key" text="England" id="item1"/>
+                    <core:Item xmlns:core="sap.ui.core" key="item-2-key" text="Germany" id="item2"/>
+                    <core:Item xmlns:core="sap.ui.core" key="item-3-key" text="USA" id="item3"/>
+                    <core:Item xmlns:core="sap.ui.core" key="item-4-key" text="Philippines" id="item4"/>
+                </items>   
+            </ComboBox>
+            <Label text="" id="label6" visible="false"/>
+
+            <sap.ui.layout:HorizontalLayout xmlns:sap.ui.layout="sap.ui.layout" id="form2" class="sapUiResponsiveContentPadding">
+                <sap.ui.layout:content>
+                    <Button xmlns:content="sap.ui.mdc.valuehelp.content" xmlns:odata="sap.ui.comp.odata" xmlns:mvc="sap.ui.core.mvc" xmlns:sap.ui.layout.form="sap.ui.layout.form" xmlns:sap.ui.core="sap.ui.core" xmlns="sap.m" id="saveButton" text="Save" type="Accept" width="100%"/>
+                    <Button xmlns:content="sap.ui.mdc.valuehelp.content" xmlns:odata="sap.ui.comp.odata" xmlns:mvc="sap.ui.core.mvc" xmlns:sap.ui.layout.form="sap.ui.layout.form" xmlns:sap.ui.core="sap.ui.core" xmlns="sap.m" id="clearButton" press="onClear" text="Clear" type="Reject" width="100%"/>  
+                </sap.ui.layout:content>
+            </sap.ui.layout:HorizontalLayout>
+
+            </sap.ui.layout.form:content>
+       </sap.ui.layout.form:SimpleForm>
+   </content>
+   </Page>
+</mvc:View>
